@@ -4,11 +4,3 @@ Mettre ici la liste des fichiers qu'on a modifiés et pas encore pushés (pour u
 
 
 ###  Fichiers modifiés par : Maxime
-* Dao
-* InscriptionRegate
-* InscriptionCourse
-* Course
-* Regate
-* Bateau
-* User
-* regates.sql
