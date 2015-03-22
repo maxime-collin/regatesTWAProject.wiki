@@ -4,7 +4,3 @@ Mettre ici la liste des fichiers qu'on a modifiés et pas encore pushés (pour u
 
 
 ###  Fichiers modifiés par : Maxime
-* form_date.html
-* regate_form.html
-* regate.js
-* regate_add.js
